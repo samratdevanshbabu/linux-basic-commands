@@ -1,0 +1,16 @@
+Linux Commands Practice
+
+Command 1: pwd
+Use: Shows current directory
+
+Command 2: ls
+Use: Shows files and folders
+
+Command 3: whoami
+Use: Shows current username
+
+Command 4: date
+Use: Shows current date and time
+
+Command 5: uname
+Use: Shows system information
